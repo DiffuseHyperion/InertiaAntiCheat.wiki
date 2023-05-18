@@ -37,7 +37,7 @@ showHash = true
 ```
 *Note that Wrust and Meteor client is already blocked!*
 
-## If you want to block other mods...
+## Blacklisting Mods
 1. Set `debug = false` to `debug = true` in your config and restart the server.
 2. Join your server with the mod you want to block installed.
 3. You will see something like this in your logs:
@@ -46,8 +46,8 @@ showHash = true
 `blacklist = ["Wurst Client", "Meteor Client", "Full Brightness Toggle"]`
 5. Restart the server and enjoy!
 
-## If you want to ensure all players have installed a mod...
-1. Do step 1-3 in [here](#if-you-want-to-block-other-mods...)
+## Whitelisting Mods
+1. Do step 1-3 in [here](#blacklisting-mods)
 2. If you want to force "Sodium", add it into your config's `whitelist`. For example:
 `whitelist = ["Sodium"]`
 3. Restart the server and enjoy!
