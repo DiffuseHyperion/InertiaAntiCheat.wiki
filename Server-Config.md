@@ -51,3 +51,14 @@ showHash = true
 2. If you want to force "Sodium", add it into your config's `whitelist`. For example:
 `whitelist = ["Sodium"]`
 3. Restart the server and enjoy!
+
+## Checking against a hash
+**This is useful for those running a modpack server, and want their players to only be running mods within the modpack.**
+1. Set `hash` to something random to enable hashing on the server.
+2. Set `showHash = false` to `showHash = true` in your config and restart the server.
+3. Join your server with the modpack installed.
+4. You will see something like this in your logs:
+`[12:43:55] [Netty Server IO #2/INFO] (InertiaAntiCheat) DiffuseHyperions's modlist hash: us1aYuIabMCeofgnX+B7Bw==`
+5. Set `hash` to the displayed hash. In this example, you would do: `hash = "us1aYuIabMCeofgnX+B7Bw=="`
+6. Set `showHash = true` to `showHash = false` in your config and restart the server.
+7. Enjoy!
