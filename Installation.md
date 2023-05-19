@@ -1,6 +1,6 @@
-## Simply install the mod like any other mod!
+**Simply install the mod like any other mod!**
 
-_**Both server and client needs the mod for proper functionality.**_
+_**Both server and client needs the mod for proper functionality!**_
 
 _**You will also need to install [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)!**_
 
