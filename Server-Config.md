@@ -1,3 +1,5 @@
+# CURRENTLY OURDATED, WILL UPDATE LATER
+
 # Default server config
 ```
 # Time to wait for the client to send back their mod list before kicking them.
