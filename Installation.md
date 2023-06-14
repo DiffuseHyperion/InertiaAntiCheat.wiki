@@ -1,7 +1,9 @@
-**Simply install the mod like any other mod!**
+# Mod installation
 
-_**Both server and client needs the mod for proper functionality!**_
+**Download the mod from [Modrinth](https://modrinth.com/mod/inertiaanticheat/versions#all-versions).**
 
-_**You will also need to install [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)!**_
+**Install the mod in both the client and server!**
 
-Refer to [here](https://github.com/DiffuseHyperion/InertiaAntiCheat/wiki/Server-Config) to see how to configure the mod's config in your server.
+_You will also need [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api) in the client and server!_
+
+_Refer to [here](https://github.com/DiffuseHyperion/InertiaAntiCheat/wiki/Server-Config) to see how to configure the mod's config in your server._
