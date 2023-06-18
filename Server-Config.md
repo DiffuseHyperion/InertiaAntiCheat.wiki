@@ -70,7 +70,7 @@ version = 1
 
 ## Whitelisting Mods
 1. Do step 1-2 in [here](#blacklisting-mods)
-2. If you want to force "Sodium", add it into your config's whitelist. For example: whitelist = ["Sodium"]
+2. If you want to force "Sodium", add it into your config's whitelist. For example: `whitelist = ["Sodium"]`
 3. Restart the server and enjoy!
 4. Optionally, set `showMods = true` to `showMods = false` to decrease clutter in your logs.
 
@@ -82,3 +82,13 @@ version = 1
 3. Set `hash` to the displayed hash. In this example, you would do: `hash = "us1aYuIabMCeofgnX+B7Bw=="`
 4. Restart the server and enjoy!
 5. Optionally, set `showHash = true` to `showHash = false` to decrease clutter in your logs.
+
+## Soft-whitelisting mods
+**This will only be in effect is hash mode is being used!**
+
+**This allows clients to use optional client mods that the owner has allowed.**
+1. Set `showMods = false` to `showMods = true` to see mod names.
+2. Restart the server and join with the mods you want to be soft-whitelisted.
+3. Add the mod into the soft whitelist. For example: `softWhitelist = ["Sodium"]`
+4. Set `showHash = false` to `showHash = true` to see modlist hashes.
+5. Follow the steps in [here](#checking-against-a-hash).
