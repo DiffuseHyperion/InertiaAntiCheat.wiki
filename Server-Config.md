@@ -91,4 +91,4 @@ version = 1
 2. Restart the server and join with the mods you want to be soft-whitelisted.
 3. Add the mod into the soft whitelist. For example: `softWhitelist = ["Sodium"]`
 4. Set `showHash = false` to `showHash = true` to see modlist hashes.
-5. Follow the steps in [here](#checking-against-a-hash).
+5. Restart the server and follow the steps in [here](#checking-against-a-hash).
