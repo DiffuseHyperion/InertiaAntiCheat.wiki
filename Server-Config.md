@@ -79,7 +79,7 @@ version = 1
 1. Join your server with the modpack installed.
 2. You will see something like this in your logs:
 `[12:43:55] [Netty Server IO #2/INFO] (InertiaAntiCheat) DiffuseHyperions's modlist hash: us1aYuIabMCeofgnX+B7Bw==`
-3. Set `hash` to the displayed hash. In this example, you would do: `hash = "us1aYuIabMCeofgnX+B7Bw=="`
+3. Add the displayed hash into the `hash` list. In this example, you would add: `hash = ["us1aYuIabMCeofgnX+B7Bw=="]`
 4. Restart the server and enjoy!
 5. Optionally, set `showHash = true` to `showHash = false` to decrease clutter in your logs.
 
@@ -92,3 +92,6 @@ version = 1
 3. Add the mod into the soft whitelist. For example: `softWhitelist = ["Sodium"]`
 4. Set `showHash = false` to `showHash = true` to see modlist hashes.
 5. Restart the server and follow the steps in [here](#checking-against-a-hash).
+
+## Bypassing checks
+The mod adds the permission `inertiaanticheat.bypass`, which allows users to bypass all mod checks. You can use any permission plugin to add this permission to players.
