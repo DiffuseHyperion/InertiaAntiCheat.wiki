@@ -7,7 +7,7 @@ _[Fabric API](https://modrinth.com/mod/fabric-api) will also be needed._
 
 Most settings are already explained in the config file. Please read through them before making any settings.
 
-By default, Wrust and Meteor client is already blocked. Refer to the insructions below to see how to block more mods.
+By default, Wrust and Meteor client is already blocked. Refer to the instructions below to see how to block more mods.
 
 ## Default server config
 ```
@@ -104,7 +104,7 @@ The mod adds the permission `inertiaanticheat.bypass`, which allows users to byp
 
 # End to End encryption
 
-Enabling end-to-end encryption will encrypt mod lists coming from clients, ensuring that outside sources cannot see or modify client's modlists.
+Enabling end-to-end encryption will encrypt mod lists coming from clients, ensuring that outside sources cannot see or modify client's mod lists.
 
 This does NOT prevent clients from spoofing their mod lists.
 
@@ -133,7 +133,3 @@ This does NOT prevent clients from spoofing their mod lists.
 3. They will then send both encrypted mod list and AES key to the server as their response.
 
 4. The server will then decrypt the AES key using their RSA private key, then decrypt the mod list using the AES key.
-
-### Why use AES keys instead of encrypting the mod list using the RSA public key?
-
-This is done to reduce the size of the RSA key, because you need a pretty big key to encrypt a pretty big mod list.
