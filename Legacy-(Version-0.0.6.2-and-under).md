@@ -5,7 +5,7 @@ _[Fabric API](https://modrinth.com/mod/fabric-api) is also needed for the mod to
 
 # Configuration 
 
-Most settings are already explained in the config file. Please read through them before making any settings.
+Most settings are already explained in the config file. Please read through them before making any changes.
 
 By default, Wrust and Meteor client is already blocked. Refer to the instructions below to see how to block more mods.
 
