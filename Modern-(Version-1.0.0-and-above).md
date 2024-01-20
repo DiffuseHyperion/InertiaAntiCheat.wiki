@@ -3,6 +3,10 @@ The mod needs to be used by both the server and all clients.
 
 _[Fabric API](https://modrinth.com/mod/fabric-api) is also needed for the mod to work._
 
+**Warning! You need to use versions 0.93.0 or above for the mod to work.**
+
+**This is because [a (extremely old) bug](https://github.com/FabricMC/fabric/pull/3495) was only fixed on version 0.93.0, which is crucial for the mod to work.**
+
 ***
 
 # Configuration 
