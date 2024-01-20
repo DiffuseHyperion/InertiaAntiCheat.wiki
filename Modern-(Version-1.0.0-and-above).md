@@ -1,5 +1,3 @@
-# WORK IN PROGRESS
-
 # Installation
 The mod needs to be used by both the server and all clients.
 
