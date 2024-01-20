@@ -47,12 +47,14 @@ For example, you may want to soft-whitelist a zoom/fullbright/e.t.c mod for play
 1. Head to https://iac.diffusehyperion.me
 2. Select / Drag all mods within your modpack, including those you want to be whitelisted.
 3. Select the algorithm you are using.
-4. Select all mods you want to be soft
-4. Submit your mods.
-5. Copy the combined checksum at the top into your config.
+4. Mark all mods you want to be soft whitelisted on the box to the right.
+5. Submit your mods.
+6. Copy the combined checksum at the top into your config.
     - For example: `checksum = ["a12ea040af5bc8ec78a55b2802c1960b"]
-6. (OPTIONAL) Add the actual name of your modpack into your config. 
+7. (OPTIONAL) Add the actual name of your modpack into your config. 
     - For example: `friendlyChecksum = ["Requires Modpack:", "My Modpack!"]`
+8. Add each soft whitelisted mod's checksum into your config's soft whitelist.
+    - For example: `softWhitelist = ["a207fcc0ea334a8bdb95a955e51f5bcb"]`
 
 ## Bypassing checks
 The mod adds the permission `inertiaanticheat.bypass`, which allows users to bypass all mod checks. You can use any permission plugin to add this permission to players.
