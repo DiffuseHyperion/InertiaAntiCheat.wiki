@@ -3,6 +3,10 @@ The mod needs to be used by both the server and all clients.
 
 _[Fabric API](https://modrinth.com/mod/fabric-api) is also needed for the mod to work._
 
+
+***
+
+
 # Configuration 
 
 Most settings are already explained in the config file. Please read through them before making any changes.
