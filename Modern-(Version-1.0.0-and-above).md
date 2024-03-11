@@ -19,7 +19,7 @@ Most settings are already explained in the config file. Please read through them
 This is great if you want to ban certain cheat mods only, but allow all others.
 
 ### Blacklisting Mods
-1. Head to https://iac.diffusehyperion.me
+1. Head to https://iac.diffusehyperion.com
 2. Select / Drag all mods you want to be blacklisted.
 3. Select the algorithm you are using.
 4. Copy each mod's checksum on the right into your config's blacklist. 
@@ -46,7 +46,7 @@ This is useful for those running a server with a modpack, and want their players
 
 For example, you may want to soft-whitelist a zoom/fullbright/e.t.c mod for players who want one, but do not necessarily want it to be in your default modpack. 
 
-1. Head to https://iac.diffusehyperion.me
+1. Head to https://iac.diffusehyperion.com
 2. Select / Drag all mods within your modpack, including those you want to be whitelisted.
 3. Select the algorithm you are using.
 4. Mark all mods you want to be soft whitelisted on the box to the right.
