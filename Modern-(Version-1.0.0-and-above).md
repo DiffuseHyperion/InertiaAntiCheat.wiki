@@ -28,7 +28,7 @@ This is great if you want to ban certain cheat mods only, but allow all others.
     - For example: `friendlyBlacklist = ["Blacklisted Mods:", "Wrust Client", "Meteor Client"]`
 
 ### Whitelisting Mods
-1. Head to https://iac.diffusehyperion.me
+1. Head to https://iac.diffusehyperion.com
 2. Select / Drag all mods you want to be whitelisted.
 3. Select the algorithm you are using.
 4. Copy each mod's checksum on the right into your config's whitelist. 
